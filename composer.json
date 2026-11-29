@@ -1,0 +1,42 @@
+{
+    "name": "captchala/osticket",
+    "type": "library",
+    "description": "CaptchaLa CAPTCHA plugin for osTicket: protects the open-ticket, sign-in, registration and password-reset forms of the client portal and the staff login.",
+    "homepage": "https://captcha.la/",
+    "keywords": [
+        "osticket",
+        "plugin",
+        "captcha",
+        "captchala",
+        "anti-spam",
+        "support-desk"
+    ],
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "CaptchaLa",
+            "email": "supply@captcha.la",
+            "homepage": "https://captcha.la/",
+            "role": "Lead Developer"
+        }
+    ],
+    "support": {
+        "email": "supply@captcha.la",
+        "issues": "https://github.com/Captcha-La/osticket-captchala/issues",
+        "source": "https://github.com/Captcha-La/osticket-captchala"
+    },
+    "require": {
+        "php": ">=8.0",
+        "captchala/captchala-php": "^1.2.8"
+    },
+    "config": {
+        "vendor-dir": "captchala/vendor",
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "extra": {
+        "display-name": "CaptchaLa CAPTCHA for osTicket"
+    }
+}
